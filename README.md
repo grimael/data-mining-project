@@ -191,8 +191,7 @@ Segment caractérisé par des plaintes. Les clients ont un comportement d'achat 
 ### 1. Cloner le depot
 
 ```bash
-git clone https://github.com/votre-utilisateur/votre-repo.git
-cd votre-repo
+git clone https://github.com/grimael/data-mining-project.git
 ```
 
 ### 2. Installer les dependances
